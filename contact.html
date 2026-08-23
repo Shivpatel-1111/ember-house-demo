@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | The Ember House, Alibaug</title>
+<meta name="description" content="Get in touch with The Ember House — address, phone, email, opening hours and directions for our boutique hotel and restaurant in Alibaug.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Contact | The Ember House">
+<meta property="og:description" content="Reach The Ember House, Alibaug — phone, email, address and hours.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1445264718234-a457c2064863?q=80&w=1200&auto=format&fit=crop">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Marcellus&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header scrolled">
+  <div class="container header-inner">
+    <a href="index.html" class="brand" aria-label="The Ember House home">
+      <span class="mark"><i></i></span>
+      <span><span class="brand-name">The <b>Ember</b> House</span><span class="brand-sub">Alibaug &middot; Est. 2016</span></span>
+    </a>
+    <nav class="nav-desktop" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="restaurant.html">Restaurant</a>
+      <a href="menu.html">Menu</a>
+      <a href="rooms.html">Rooms</a>
+      <a href="index.html#experiences">Experiences</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="index.html#offers">Offers</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a href="index.html#reservation" class="btn btn-gold btn-sm">Reserve Now</a>
+      <button class="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<nav class="mobile-nav" aria-label="Mobile">
+  <a href="index.html">Home</a>
+  <a href="restaurant.html">Restaurant</a>
+  <a href="menu.html">Menu</a>
+  <a href="rooms.html">Rooms</a>
+  <a href="index.html#experiences">Experiences</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="index.html#offers">Offers</a>
+  <a href="contact.html">Contact</a>
+  <a href="index.html#reservation" class="btn btn-gold">Reserve Now</a>
+</nav>
+
+<section class="page-hero" style="background-image:url('https://images.unsplash.com/photo-1445264718234-a457c2064863?q=80&w=1600&auto=format&fit=crop')">
+  <div class="container page-hero-content">
+    <p class="breadcrumb"><a href="index.html">Home</a> / Contact</p>
+    <h1>Contact Us</h1>
+    <p>Questions about a stay, a table, or a private event &mdash; our team is here to help.</p>
+  </div>
+</section>
+
+<section class="bg-cream">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="reveal">
+        <p class="section-eyebrow">Send a Message</p>
+        <h2 class="section-title">We'd love to <em>hear from you</em></h2>
+        <p class="section-sub">Fill in the form and our team will respond within 24 hours.</p>
+        <div class="contact-form" style="margin-top:36px">
+          <form novalidate>
+            <div class="form-row">
+              <div class="field"><label for="c-name">Full Name</label><input id="c-name" type="text" required placeholder="Your name"></div>
+              <div class="field"><label for="c-phone">Phone</label><input id="c-phone" type="tel" required placeholder="+91"></div>
+            </div>
+            <div class="field"><label for="c-email">Email</label><input id="c-email" type="email" required placeholder="you@example.com"></div>
+            <div class="field"><label for="c-subject">Subject</label>
+              <select id="c-subject" required>
+                <option value="">Select a topic</option>
+                <option>Room Reservation</option>
+                <option>Restaurant Booking</option>
+                <option>Private Event</option>
+                <option>General Enquiry</option>
+              </select>
+            </div>
+            <div class="field"><label for="c-message">Message</label><textarea id="c-message" required placeholder="Tell us how we can help..."></textarea></div>
+            <button type="submit" class="btn btn-gold btn-block">Send Message</button>
+          </form>
+          <div class="form-success">
+            <i data-lucide="check-circle-2"></i>
+            <h3>Message Sent</h3>
+            <p>Thank you for reaching out &mdash; we'll be in touch within 24 hours.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal reveal-delay-1">
+        <p class="section-eyebrow">Reach Us Directly</p>
+        <h2 class="section-title">Contact <em>details</em></h2>
+        <div class="contact-cards" style="margin-top:36px">
+          <div class="contact-card"><i data-lucide="phone"></i><h4>Phone</h4><p>+91 98765 43210</p></div>
+          <div class="contact-card"><i data-lucide="mail"></i><h4>Email</h4><p>hello@theemberhouse.example</p></div>
+          <div class="contact-card"><i data-lucide="map-pin"></i><h4>Address</h4><p>Plot 14, Kihim Beach Road,<br>Alibaug, Maharashtra 402201</p></div>
+          <div class="contact-card"><i data-lucide="clock"></i><h4>Front Desk</h4><p>Open 24 hours, every day</p></div>
+        </div>
+        <div style="margin-top:30px;background:var(--cream-soft);border:1px solid var(--beige);padding:26px">
+          <h4 style="font-family:var(--font-accent);font-size:.9rem;letter-spacing:.06em;color:var(--burgundy-deep);margin-bottom:14px">Opening Hours</h4>
+          <p style="font-size:.88rem;color:#6b5951;margin:6px 0">Restaurant &mdash; Lunch: 12:00pm &ndash; 3:30pm</p>
+          <p style="font-size:.88rem;color:#6b5951;margin:6px 0">Restaurant &mdash; Dinner: 7:00pm &ndash; 11:30pm</p>
+          <p style="font-size:.88rem;color:#6b5951;margin:6px 0">The Tide Bar: 5:00pm &ndash; 12:30am</p>
+          <p style="font-size:.88rem;color:#6b5951;margin:6px 0">Front Desk &amp; Concierge: 24 hours</p>
+        </div>
+        <div class="footer-social" style="margin-top:24px">
+          <a href="#" aria-label="Instagram" style="border-color:var(--beige);color:var(--burgundy-deep)"><i data-lucide="instagram"></i></a>
+          <a href="#" aria-label="Facebook" style="border-color:var(--beige);color:var(--burgundy-deep)"><i data-lucide="facebook"></i></a>
+          <a href="#" aria-label="Twitter / X" style="border-color:var(--beige);color:var(--burgundy-deep)"><i data-lucide="twitter"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="location">
+  <div class="location-grid">
+    <div class="location-map">
+      <iframe src="https://www.google.com/maps?q=Alibaug,Maharashtra,India&output=embed" loading="lazy" title="Map showing The Ember House location in Alibaug" allowfullscreen></iframe>
+    </div>
+    <div class="location-info">
+      <p class="section-eyebrow">Getting Here</p>
+      <h2>Find your way to <em>The Ember House</em></h2>
+      <ul class="info-list">
+        <li><i data-lucide="map-pin"></i><div><b>By Road</b><p>90 minutes from Mumbai via the Mumbai&ndash;Goa highway and Alibaug bypass.</p></div></li>
+        <li><i data-lucide="ship"></i><div><b>By Ferry</b><p>40-minute ferry from Gateway of India to Mandwa jetty, then a 25-minute drive.</p></div></li>
+        <li><i data-lucide="plane"></i><div><b>By Air</b><p>Nearest airport is Chhatrapati Shivaji Maharaj International, Mumbai (2 hours).</p></div></li>
+        <li><i data-lucide="car"></i><div><b>Airport Transfers</b><p>Available on request &mdash; ask your reservations coordinator.</p></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand" style="color:var(--cream-soft)">
+          <span class="mark"><i></i></span>
+          <span><span class="brand-name">The <b>Ember</b> House</span><span class="brand-sub">Alibaug &middot; Est. 2016</span></span>
+        </div>
+        <p>A boutique restaurant and hotel on the Alibaug coast &mdash; nine keys, three dining rooms, one warm welcome.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+          <a href="#" aria-label="Twitter / X"><i data-lucide="twitter"></i></a>
+        </div>
+      </div>
+      <div><h4>Explore</h4><ul class="footer-links"><li><a href="restaurant.html">Restaurant</a></li><li><a href="menu.html">Menu</a></li><li><a href="rooms.html">Rooms</a></li><li><a href="gallery.html">Gallery</a></li></ul></div>
+      <div><h4>Guest Info</h4><ul class="footer-links"><li><a href="index.html#offers">Offers</a></li><li><a href="index.html#reservation">Reservations</a></li><li><a href="contact.html">Contact</a></li><li><a href="#location">Location</a></li></ul></div>
+      <div>
+        <h4>Stay in Touch</h4>
+        <p style="font-size:.88rem;opacity:.8;font-weight:300">Seasonal menus, offers and events from The Ember House.</p>
+        <form class="newsletter" onsubmit="event.preventDefault(); this.reset(); this.querySelector('input').placeholder='Thank you for subscribing';">
+          <input type="email" placeholder="Your email address" required aria-label="Email for newsletter">
+          <button type="submit" aria-label="Subscribe"><i data-lucide="arrow-right"></i></button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>&copy; 2026 The Ember House. All rights reserved.</span><span>Designed with warmth in Alibaug, India.</span></div>
+  </div>
+</footer>
+
+<button class="back-to-top" aria-label="Back to top"><i data-lucide="arrow-up"></i></button>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script>if(window.lucide){lucide.createIcons();}</script>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rooms &amp; Suites | The Ember House, Alibaug</title>
+<meta name="description" content="Nine boutique keys at The Ember House, Alibaug — Deluxe Rooms, Executive Suites, Premium Suites and the standalone Luxury Residence.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rooms &amp; Suites | The Ember House">
+<meta property="og:description" content="Nine boutique keys, each unlike the other, at The Ember House, Alibaug.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1591088398332-8a7791972843?q=80&w=1200&auto=format&fit=crop">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Marcellus&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header scrolled">
+  <div class="container header-inner">
+    <a href="index.html" class="brand" aria-label="The Ember House home">
+      <span class="mark"><i></i></span>
+      <span><span class="brand-name">The <b>Ember</b> House</span><span class="brand-sub">Alibaug &middot; Est. 2016</span></span>
+    </a>
+    <nav class="nav-desktop" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="restaurant.html">Restaurant</a>
+      <a href="menu.html">Menu</a>
+      <a href="rooms.html" class="active">Rooms</a>
+      <a href="index.html#experiences">Experiences</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="index.html#offers">Offers</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a href="index.html#reservation" class="btn btn-gold btn-sm">Reserve Now</a>
+      <button class="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<nav class="mobile-nav" aria-label="Mobile">
+  <a href="index.html">Home</a>
+  <a href="restaurant.html">Restaurant</a>
+  <a href="menu.html">Menu</a>
+  <a href="rooms.html">Rooms</a>
+  <a href="index.html#experiences">Experiences</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="index.html#offers">Offers</a>
+  <a href="contact.html">Contact</a>
+  <a href="index.html#reservation" class="btn btn-gold">Reserve Now</a>
+</nav>
+
+<section class="page-hero" style="background-image:url('https://images.unsplash.com/photo-1591088398332-8a7791972843?q=80&w=1600&auto=format&fit=crop')">
+  <div class="container page-hero-content">
+    <p class="breadcrumb"><a href="index.html">Home</a> / Rooms</p>
+    <h1>Rooms &amp; Suites</h1>
+    <p>Nine boutique keys across four room types &mdash; each individually designed, none of them alike.</p>
+  </div>
+</section>
+
+<section class="bg-cream">
+  <div class="container">
+    <div class="room-filters">
+      <button class="menu-tab room-filter active" data-filter="all">All Rooms</button>
+      <button class="menu-tab room-filter" data-filter="deluxe">Deluxe</button>
+      <button class="menu-tab room-filter" data-filter="suite">Suites</button>
+      <button class="menu-tab room-filter" data-filter="residence">Residence</button>
+    </div>
+
+    <div class="room-grid">
+
+      <div class="room-card reveal" data-category="deluxe">
+        <div class="room-img"><span class="room-badge">Most Booked</span><img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?q=80&w=1000&auto=format&fit=crop" alt="Deluxe Room with garden view"></div>
+        <div class="room-body">
+          <h3>Deluxe Room</h3>
+          <div class="room-meta">
+            <span><i data-lucide="users" class="icon-inline"></i>2 Guests</span>
+            <span><i data-lucide="bed" class="icon-inline"></i>King Bed</span>
+            <span><i data-lucide="square" class="icon-inline"></i>340 sq.ft</span>
+          </div>
+          <div class="room-amenities"><span>Garden View</span><span>Rain Shower</span><span>Free Wi-Fi</span><span>Mini Bar</span></div>
+          <div class="room-footer">
+            <div class="room-price"><b>&#8377;12,500</b><span>per night</span></div>
+            <button class="btn btn-gold btn-sm js-book-now" data-room="Deluxe Room" data-price="&#8377;12,500 / night">Book Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="room-card reveal reveal-delay-1" data-category="suite">
+        <div class="room-img"><span class="room-badge">Balcony</span><img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?q=80&w=1000&auto=format&fit=crop" alt="Executive Suite bathroom and lounge"></div>
+        <div class="room-body">
+          <h3>Executive Suite</h3>
+          <div class="room-meta">
+            <span><i data-lucide="users" class="icon-inline"></i>2 Guests</span>
+            <span><i data-lucide="bed" class="icon-inline"></i>King Bed</span>
+            <span><i data-lucide="square" class="icon-inline"></i>520 sq.ft</span>
+          </div>
+          <div class="room-amenities"><span>Private Balcony</span><span>Soaking Tub</span><span>Free Wi-Fi</span><span>Nespresso Bar</span></div>
+          <div class="room-footer">
+            <div class="room-price"><b>&#8377;19,800</b><span>per night</span></div>
+            <button class="btn btn-gold btn-sm js-book-now" data-room="Executive Suite" data-price="&#8377;19,800 / night">Book Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="room-card reveal" data-category="suite">
+        <div class="room-img"><span class="room-badge">Sea Facing</span><img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?q=80&w=1000&auto=format&fit=crop" alt="Premium Suite terrace overlooking the sea"></div>
+        <div class="room-body">
+          <h3>Premium Suite</h3>
+          <div class="room-meta">
+            <span><i data-lucide="users" class="icon-inline"></i>3 Guests</span>
+            <span><i data-lucide="bed" class="icon-inline"></i>King + Daybed</span>
+            <span><i data-lucide="square" class="icon-inline"></i>650 sq.ft</span>
+          </div>
+          <div class="room-amenities"><span>Sea View</span><span>Private Terrace</span><span>Butler Service</span><span>Bathtub</span></div>
+          <div class="room-footer">
+            <div class="room-price"><b>&#8377;27,500</b><span>per night</span></div>
+            <button class="btn btn-gold btn-sm js-book-now" data-room="Premium Suite" data-price="&#8377;27,500 / night">Book Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="room-card reveal reveal-delay-1" data-category="residence">
+        <div class="room-img"><span class="room-badge">Private Pool</span><img src="https://images.unsplash.com/photo-1591088398332-8a7791972843?q=80&w=1000&auto=format&fit=crop" alt="Luxury Residence with private plunge pool"></div>
+        <div class="room-body">
+          <h3>Luxury Residence</h3>
+          <div class="room-meta">
+            <span><i data-lucide="users" class="icon-inline"></i>4 Guests</span>
+            <span><i data-lucide="bed" class="icon-inline"></i>2 King Beds</span>
+            <span><i data-lucide="square" class="icon-inline"></i>980 sq.ft</span>
+          </div>
+          <div class="room-amenities"><span>Private Plunge Pool</span><span>Standalone Villa</span><span>Personal Butler</span><span>Outdoor Shower</span></div>
+          <div class="room-footer">
+            <div class="room-price"><b>&#8377;38,000</b><span>per night</span></div>
+            <button class="btn btn-gold btn-sm js-book-now" data-room="Luxury Residence" data-price="&#8377;38,000 / night">Book Now</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="bg-dark" id="amenities">
+  <div class="container">
+    <p class="section-eyebrow center">Hotel Amenities</p>
+    <h2 class="section-title center">Included with <em>every stay</em></h2>
+  </div>
+  <div class="amenity-grid">
+    <div class="amenity-item reveal"><i data-lucide="wifi" style="width:30px;height:30px;color:var(--gold);display:block;margin:0 auto 18px"></i><h4>Wi-Fi Throughout</h4><p>Complimentary high-speed access</p></div>
+    <div class="amenity-item reveal reveal-delay-1"><i data-lucide="utensils-crossed" style="width:30px;height:30px;color:var(--gold);display:block;margin:0 auto 18px"></i><h4>All-Day Restaurant</h4><p>Three dining spaces, one kitchen</p></div>
+    <div class="amenity-item reveal reveal-delay-2"><i data-lucide="concierge-bell" style="width:30px;height:30px;color:var(--gold);display:block;margin:0 auto 18px"></i><h4>Room Service</h4><p>Available 7am &ndash; midnight</p></div>
+    <div class="amenity-item reveal reveal-delay-3"><i data-lucide="waves" style="width:30px;height:30px;color:var(--gold);display:block;margin:0 auto 18px"></i><h4>Swimming Pool</h4><p>Heated infinity pool &amp; sun deck</p></div>
+    <div class="amenity-item reveal"><i data-lucide="dumbbell" style="width:30px;height:30px;color:var(--gold);display:block;margin:0 auto 18px"></i><h4>Fitness Studio</h4><p>Open-air gym overlooking the garden</p></div>
+    <div class="amenity-item reveal reveal-delay-1"><i data-lucide="car" style="width:30px;height:30px;color:var(--gold);display:block;margin:0 auto 18px"></i><h4>Valet Parking</h4><p>Complimentary &amp; secure</p></div>
+    <div class="amenity-item reveal reveal-delay-2"><i data-lucide="bell" style="width:30px;height:30px;color:var(--gold);display:block;margin:0 auto 18px"></i><h4>Concierge</h4><p>Bookings, transfers &amp; local tips</p></div>
+    <div class="amenity-item reveal reveal-delay-3"><i data-lucide="leaf" style="width:30px;height:30px;color:var(--gold);display:block;margin:0 auto 18px"></i><h4>Garden Spa</h4><p>Ayurvedic &amp; holistic treatments</p></div>
+  </div>
+</section>
+
+<section class="bg-soft text-center">
+  <div class="container">
+    <p class="section-eyebrow center">Not Sure Which Room?</p>
+    <h2 class="section-title center">Talk to our <em>reservations team</em></h2>
+    <p class="section-sub center">We're happy to help you choose the right room for the occasion.</p>
+    <a href="contact.html" class="btn btn-outline-dark" style="margin-top:30px">Contact Us</a>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand" style="color:var(--cream-soft)">
+          <span class="mark"><i></i></span>
+          <span><span class="brand-name">The <b>Ember</b> House</span><span class="brand-sub">Alibaug &middot; Est. 2016</span></span>
+        </div>
+        <p>A boutique restaurant and hotel on the Alibaug coast &mdash; nine keys, three dining rooms, one warm welcome.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+          <a href="#" aria-label="Twitter / X"><i data-lucide="twitter"></i></a>
+        </div>
+      </div>
+      <div><h4>Explore</h4><ul class="footer-links"><li><a href="restaurant.html">Restaurant</a></li><li><a href="menu.html">Menu</a></li><li><a href="rooms.html">Rooms</a></li><li><a href="gallery.html">Gallery</a></li></ul></div>
+      <div><h4>Guest Info</h4><ul class="footer-links"><li><a href="index.html#offers">Offers</a></li><li><a href="index.html#reservation">Reservations</a></li><li><a href="contact.html">Contact</a></li><li><a href="index.html#location">Location</a></li></ul></div>
+      <div>
+        <h4>Stay in Touch</h4>
+        <p style="font-size:.88rem;opacity:.8;font-weight:300">Seasonal menus, offers and events from The Ember House.</p>
+        <form class="newsletter" onsubmit="event.preventDefault(); this.reset(); this.querySelector('input').placeholder='Thank you for subscribing';">
+          <input type="email" placeholder="Your email address" required aria-label="Email for newsletter">
+          <button type="submit" aria-label="Subscribe"><i data-lucide="arrow-right"></i></button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>&copy; 2026 The Ember House. All rights reserved.</span><span>Designed with warmth in Alibaug, India.</span></div>
+  </div>
+</footer>
+
+<!-- Booking Modal -->
+<div class="modal-overlay">
+  <div class="modal-box">
+    <button class="modal-close" aria-label="Close"><i data-lucide="x"></i></button>
+    <h3 id="modalRoomName">Room</h3>
+    <p class="modal-room-price" id="modalRoomPrice">&#8377;0 / night</p>
+    <form>
+      <input type="hidden" id="modalRoomInput">
+      <div class="field"><label for="bk-name">Full Name</label><input id="bk-name" type="text" required placeholder="Your name"></div>
+      <div class="field"><label for="bk-email">Email</label><input id="bk-email" type="email" required placeholder="you@example.com"></div>
+      <div class="form-row">
+        <div class="field"><label for="bk-checkin">Check-In</label><input id="bk-checkin" type="date" required></div>
+        <div class="field"><label for="bk-checkout">Check-Out</label><input id="bk-checkout" type="date" required></div>
+      </div>
+      <div class="field"><label for="bk-guests">Guests</label>
+        <select id="bk-guests" required><option value="">Select</option><option>1 Guest</option><option>2 Guests</option><option>3 Guests</option><option>4 Guests</option></select>
+      </div>
+      <button type="submit" class="btn btn-gold btn-block">Request Booking</button>
+    </form>
+    <div class="modal-success" style="display:none;text-align:center;padding:20px 0">
+      <i data-lucide="check-circle-2" style="width:48px;height:48px;color:var(--gold-dim);margin:0 auto 16px;display:block"></i>
+      <h3>Request Sent</h3>
+      <p style="color:#6b5951;font-size:.9rem;margin-top:8px">We'll confirm availability by email shortly.</p>
+    </div>
+  </div>
+</div>
+
+<button class="back-to-top" aria-label="Back to top"><i data-lucide="arrow-up"></i></button>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script>if(window.lucide){lucide.createIcons();}</script>
+<script src="js/main.js"></script>
+</body>
+</html>
